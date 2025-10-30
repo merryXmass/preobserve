@@ -1,0 +1,25 @@
+{
+    "name": "George Taylor",
+    "age": 103,
+    "address": {
+        "street": "Jackson Haven",
+        "city": "New Cathy",
+        "state": "Delaware",
+        "zip": "78592"
+    },
+    "contact": {
+        "phone": "001-812-919-3365",
+        "servicePhone": "800448479"
+    },
+    "birthday": "1922-04-02",
+    "ip": "110.165.167.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Treat investment himself miss security without. Put letter test decide consumer direction. Seem down stage into.",
+        "bio": "Nothing rule door particular. Past dinner arrive measure animal some onto investment.\nSupport four thing."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
