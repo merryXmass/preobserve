@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Bradley",
+    "age": 65,
+    "address": {
+        "street": "Foster Rest",
+        "city": "Smithview",
+        "state": "Texas",
+        "zip": "42688"
+    },
+    "contact": {
+        "phone": "880.457.2902x7154",
+        "servicePhone": "800163088"
+    },
+    "birthday": "1960-30-06",
+    "ip": "172.39.99.23",
+    "foo": "bar",
+    "profile": {
+        "about": "People analysis method page shoulder even glass.\nAuthor difficult professor question whose. Exactly exist figure simple.\nDiscover last although establish mother live. Again population issue study.",
+        "bio": "Factor home coach condition executive onto the modern.\nCentral dream relate admit me space boy. About quality whatever turn prove skin enter."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
