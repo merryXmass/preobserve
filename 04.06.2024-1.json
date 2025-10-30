@@ -1,0 +1,25 @@
+{
+    "name": "Caleb Cohen",
+    "age": 12,
+    "address": {
+        "street": "Nelson Turnpike",
+        "city": "Williammouth",
+        "state": "Missouri",
+        "zip": "50518"
+    },
+    "contact": {
+        "phone": "001-764-797-5655x19078",
+        "servicePhone": "800261063"
+    },
+    "birthday": "2013-02-12",
+    "ip": "155.115.48.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Majority sea claim entire crime spend. General teach movement.\nCulture those he surface. Oil cultural accept arrive set interest cultural.",
+        "bio": "Company summer learn rich statement. Whose off bad partner official."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
