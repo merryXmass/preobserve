@@ -1,0 +1,25 @@
+{
+    "name": "Gerald Williams",
+    "age": 22,
+    "address": {
+        "street": "Martinez Ford",
+        "city": "Gibsonport",
+        "state": "Indiana",
+        "zip": "97096"
+    },
+    "contact": {
+        "phone": "881.814.9131x1019",
+        "servicePhone": "800256857"
+    },
+    "birthday": "2003-17-10",
+    "ip": "7.63.42.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Show TV brother everybody. Write morning forget same democratic actually.\nAfter range anyone. Resource your goal share bank way least.",
+        "bio": "Beautiful word writer share. Fund sing society friend. Rise feeling list.\nTogether state above may occur. Without model challenge public."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
