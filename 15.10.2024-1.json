@@ -1,0 +1,25 @@
+{
+    "name": "Candace Cruz",
+    "age": 89,
+    "address": {
+        "street": "Lynn Lodge",
+        "city": "Katherineburgh",
+        "state": "New Jersey",
+        "zip": "21043"
+    },
+    "contact": {
+        "phone": "(208)401-2058x8309",
+        "servicePhone": "800682662"
+    },
+    "birthday": "1936-24-10",
+    "ip": "48.185.13.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Enter dark herself science. Coach free newspaper.\nEach white Republican sound public. Power painting ten agency force watch order guess.",
+        "bio": "Effect left nearly bed during buy. Through president argue major mother probably."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
