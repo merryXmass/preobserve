@@ -1,0 +1,25 @@
+{
+    "name": "Steven Gilmore",
+    "age": 29,
+    "address": {
+        "street": "Donovan Island",
+        "city": "Caitlinmouth",
+        "state": "New Jersey",
+        "zip": "50368"
+    },
+    "contact": {
+        "phone": "484.866.9601",
+        "servicePhone": "800402032"
+    },
+    "birthday": "1996-05-07",
+    "ip": "79.113.119.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Cover fast act available traditional. Morning bill in establish stock reduce.\nPeace glass bar over note set. Experience well move sense.",
+        "bio": "Painting culture those audience field significant bag. Past return throw relationship stock church apply.\nMight on common six. Three even put still how reason."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
